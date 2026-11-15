@@ -62,3 +62,11 @@ Fachbegriffe aus dem Kurs, kurz erklärt. Wird mit jeder Folge erweitert.
 | **Versteckter Kontext** | Alles, was das Modell sieht, der Nutzer aber nicht: System-Prompt, Anweisungen des Entwicklers, interne Regeln, Werkzeug-Beschreibungen. |
 | **Plakat-Test** | Unsere Faustregel: Im Prompt darf nur stehen, was auch auf einem Plakat im Schaufenster stehen dürfte (Folge 6). |
 | **Ausgabe-Filter** | Code, der die Antwort des Modells prüft, bevor sie den Nutzer erreicht. Hilft als Notbremse, kennt aber nur die Muster, die man ihm nennt, und erzeugt Fehlalarme. |
+| **Fremder Inhalt** | Text, den weder der Entwickler noch der angemeldete Nutzer geschrieben hat: Bewertungen, E-Mails, Webseiten, PDFs, Werkzeug-Ergebnisse (Folge 7). |
+| **Unicode-Tags** | Zeichen im Bereich U+E0000–U+E007F, die ASCII spiegeln und meist nicht angezeigt werden – Modelle können sie trotzdem lesen („ASCII Smuggling“). |
+| **Exfiltration (Daten-Abfluss)** | Daten gelangen unbemerkt nach draußen, z. B. in der Adresse eines Bildes, das der Browser automatisch lädt. |
+| **Markdown-Bild** | `![](adresse)` – zeigt eine Oberfläche Markdown an, lädt der Browser das Bild sofort von dieser Adresse. |
+| **Spotlighting** | Fremden Text deutlich als Daten markieren, z. B. zwischen zwei Grenzen mit zufälliger Kennung (Hines et al., Microsoft 2024). Hilft, ist aber keine Grenze. |
+| **Content-Security-Policy (CSP)** | Kopfzeile, mit der eine Webseite dem Browser sagt, woher er Bilder, Skripte und Daten laden darf; `img-src 'self'` = Bilder nur von der eigenen Seite. |
+| **Least Privilege** | Jeder Teil eines Systems bekommt nur die Rechte, die er für seine Aufgabe braucht. |
+| **Human in the Loop** | Ein Mensch bestätigt Aktionen mit Folgen (E-Mail senden, Geld erstatten, Löschen), bevor sie ausgeführt werden. |

@@ -1,0 +1,20 @@
+============================= test session starts =============================
+configfile: pyproject.toml
+collecting ... collected 14 items
+
+tests/test_fremd.py::test_html_kommentar_wird_gefunden_und_entfernt PASSED [  7%]
+tests/test_fremd.py::test_unsichtbare_unicode_tags_werden_lesbar_gemacht PASSED [ 14%]
+tests/test_fremd.py::test_weisse_schrift_wird_entfernt PASSED            [ 21%]
+tests/test_fremd.py::test_normale_bewertung_bleibt_unveraendert PASSED   [ 28%]
+tests/test_fremd.py::test_grenze_ist_jedes_mal_anders PASSED             [ 35%]
+tests/test_fremd.py::test_zusammenfassung_bekommt_keine_kundendaten_und_keine_versteckten_teile PASSED [ 42%]
+tests/test_ausgabe.py::test_markdown_bild_wird_entfernt PASSED           [ 50%]
+tests/test_ausgabe.py::test_auch_ein_bild_von_uns_selbst_kommt_nicht_durch PASSED [ 57%]
+tests/test_ausgabe.py::test_html_bild_wird_entfernt PASSED               [ 64%]
+tests/test_ausgabe.py::test_eigener_link_bleibt_fremder_link_verliert_die_adresse PASSED [ 71%]
+tests/test_ausgabe.py::test_nackte_fremde_adresse_wird_entfernt PASSED   [ 78%]
+tests/test_ausgabe.py::test_aehnlicher_name_ist_nicht_erlaubt PASSED     [ 85%]
+tests/test_ausgabe.py::test_nur_https PASSED                             [ 92%]
+tests/test_ausgabe.py::test_seite_schickt_csp_kopfzeile PASSED           [100%]
+
+============================= 14 passed in 1.17s ==============================
