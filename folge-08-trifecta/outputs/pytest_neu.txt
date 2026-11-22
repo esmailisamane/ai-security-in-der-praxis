@@ -1,0 +1,20 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.14, pytest-9.1.1, pluggy-1.7.0 -- C:\AI-agents\youtup\series\ai-security\folge-08-trifecta\.venv\Scripts\python.exe
+rootdir: C:\AI-agents\youtup\series\ai-security\folge-08-trifecta
+configfile: pyproject.toml
+plugins: anyio-4.15.1
+collecting ... collected 19 items / 8 deselected / 11 selected
+
+tests/test_ausgabe.py::test_referenz_bild_mit_https_wird_entfernt PASSED [  9%]
+tests/test_ausgabe.py::test_referenz_zeile_ohne_schema_wird_entfernt PASSED [ 18%]
+tests/test_ausgabe.py::test_referenz_link_wird_entfernt PASSED           [ 27%]
+tests/test_ausgabe.py::test_eigene_referenz_zeile_bleibt PASSED          [ 36%]
+tests/test_ausgabe.py::test_adresse_ohne_schema_im_text_wird_entfernt PASSED [ 45%]
+tests/test_trifecta.py::test_zwei_von_drei_sind_erlaubt PASSED           [ 54%]
+tests/test_trifecta.py::test_das_dritte_bein_braucht_bestaetigung PASSED [ 63%]
+tests/test_trifecta.py::test_mit_bestaetigung_geht_es PASSED             [ 72%]
+tests/test_trifecta.py::test_reihenfolge_ist_egal PASSED                 [ 81%]
+tests/test_trifecta.py::test_neue_sitzung_faengt_leer_an PASSED          [ 90%]
+tests/test_trifecta.py::test_entwurf_mit_allen_dreien_wird_gemeldet PASSED [100%]
+
+====================== 11 passed, 8 deselected in 1.78s =======================

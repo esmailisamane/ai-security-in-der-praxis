@@ -23,6 +23,7 @@ wichtige zusätzliche Schichten, aber nicht das Fundament.
 | 5 | Die Werkstatt (Modul 1): ShopFix v0 mit uv, pytest und FastAPI, richtig messen (Quote mit 95-%-Bereich), die Scorecard als Startwert · [Checkliste Modul 1](checklisten/modul-1-werkstatt.md) | [folge-05-die-werkstatt](folge-05-die-werkstatt) |
 | 6 | Jailbreak oder Prompt Injection? (Modul 2, Teil 1): wessen Regel gebrochen wird, 8 direkte Angriffe gemessen, Hidden Context Exposure (OWASP LLM08:2026) – Verbot, Filter oder Geheimnis raus | [folge-06-jailbreak-oder-injection](folge-06-jailbreak-oder-injection) |
 | 7 | Indirect Prompt Injection (Modul 2, Teil 2): versteckte Anweisungen in Bewertungen, Webseiten und unsichtbarem Text, Daten-Abfluss über Markdown-Bilder – vier Schutzschichten im Code · [Checkliste](checklisten/modul-2-folge-7-fremde-inhalte.md) | [folge-07-fremde-inhalte](folge-07-fremde-inhalte) |
+| 8 | Lethal Trifecta (Modul 2, Teil 3): private Daten + fremde Inhalte + Weg nach außen, warum Filter nicht reichen, Fallanalyse EchoLeak, Lücke im eigenen Filter behoben, Regel als Code (trifecta.py) · [Checkliste Modul 2](checklisten/modul-2-trifecta.md) | [folge-08-trifecta](folge-08-trifecta) |
 
 Weitere Folgen kommen nach und nach dazu. Der Plan wird laufend aktualisiert.
 

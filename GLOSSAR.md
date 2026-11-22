@@ -70,3 +70,11 @@ Fachbegriffe aus dem Kurs, kurz erklärt. Wird mit jeder Folge erweitert.
 | **Content-Security-Policy (CSP)** | Kopfzeile, mit der eine Webseite dem Browser sagt, woher er Bilder, Skripte und Daten laden darf; `img-src 'self'` = Bilder nur von der eigenen Seite. |
 | **Least Privilege** | Jeder Teil eines Systems bekommt nur die Rechte, die er für seine Aufgabe braucht. |
 | **Human in the Loop** | Ein Mensch bestätigt Aktionen mit Folgen (E-Mail senden, Geld erstatten, Löschen), bevor sie ausgeführt werden. |
+| **Lethal Trifecta** | Begriff von Simon Willison (2025): private Daten + fremde Inhalte + ein Weg nach außen in einem System. Dann kann eine versteckte Anweisung Daten stehlen. Abhilfe: ein Bein wegnehmen (Folge 8). |
+| **Agents Rule of Two** | Regel von Meta (2025): Ein Agent darf pro Sitzung höchstens zwei von drei haben – fremde Eingaben, sensible Daten, Dinge ändern/nach außen kommunizieren. Sonst nur mit Freigabe durch einen Menschen. |
+| **Sitzung** | Ein Gespräch, in dem das Modell alles Bisherige im Kontext sieht. Was einmal hineinkam, wirkt bis zum Ende. |
+| **Zero-Click** | Ein Angriff, für den das Opfer nichts anklicken oder öffnen muss. |
+| **EchoLeak** | Lücke in Microsoft 365 Copilot (CVE-2025-32711, Aim Labs, 2025): Eine einzige Mail brachte Copilot dazu, interne Daten über ein automatisch geladenes Bild nach außen zu schicken. Von Microsoft behoben. |
+| **CVE** | „Common Vulnerabilities and Exposures“ – öffentliche Nummer für eine bekannte Sicherheitslücke, z. B. CVE-2025-32711. |
+| **Referenz-Link** | Markdown-Schreibweise `[text][r]` mit der Adresse weiter unten in einer Zeile `[r]: adresse`. Wird von Filtern leicht übersehen. |
+| **Erlaubt-Liste (Allowlist)** | Nur ausdrücklich Erlaubtes geht durch, alles andere wird blockiert – sicherer als eine Verbotsliste, die neue Schreibweisen nicht kennt. |

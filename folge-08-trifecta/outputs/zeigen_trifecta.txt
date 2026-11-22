@@ -1,0 +1,4 @@
+bestellung_lesen  -> erlaubt   ok: Bestellung des Kunden lesen
+bewertungen       -> erlaubt   ok: Bewertungen zusammenfassen
+mail_senden       -> GESTOPPT  Trifecta: 'E-Mail senden' bringt Weg nach außen dazu – nur mit Bestätigung
+berührt: ['fremde Inhalte', 'private Daten']

