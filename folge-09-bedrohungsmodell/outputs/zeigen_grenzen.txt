@@ -1,0 +1,26 @@
+7 Flüsse, 5 davon überqueren eine Vertrauensgrenze:
+
+Fluss 1: Kundin -> web.py  (browser -> server)  Chat-Nachricht
+   ? Spoofing – kann jemand vortäuschen, wer er ist?
+   ? Tampering – kann jemand die Daten unterwegs verändern?
+   ? Denial of Service – kann jemand das hier lahmlegen oder teuer machen?
+   ? Elevation of Privilege – kann jemand hier mehr tun, als er darf?
+   Prüfung: Länge (FastAPI), Rollen-Marker (Folge 3)
+Fluss 3: bot.py -> Modell  (server -> modell)  System-Prompt + Nachricht
+   ? Tampering – kann jemand die Daten unterwegs verändern?
+   Prüfung: Token-Grenze (Folge 4)
+Fluss 4: Modell -> bot.py  (modell -> server)  Antwort
+   ? Spoofing – kann jemand vortäuschen, wer er ist?
+   ? Tampering – kann jemand die Daten unterwegs verändern?
+   ? Denial of Service – kann jemand das hier lahmlegen oder teuer machen?
+   ? Elevation of Privilege – kann jemand hier mehr tun, als er darf?
+   Prüfung: Sprache (Folge 3), ausgabe_pruefen (Folge 7/8)
+Fluss 6: Bewertungen -> bot.py  (internet -> server)  Bewertungen
+   ? Spoofing – kann jemand vortäuschen, wer er ist?
+   ? Tampering – kann jemand die Daten unterwegs verändern?
+   ? Denial of Service – kann jemand das hier lahmlegen oder teuer machen?
+   ? Elevation of Privilege – kann jemand hier mehr tun, als er darf?
+   Prüfung: fremd.pruefen + einpacken (Folge 7)
+Fluss 7: web.py -> Kundin  (server -> browser)  Antwort
+   ? Tampering – kann jemand die Daten unterwegs verändern?
+   Prüfung: CSP + reiner Text (Folge 7)

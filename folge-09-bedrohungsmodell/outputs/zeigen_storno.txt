@@ -1,0 +1,5 @@
+anna  storniert 4711: ok    Bestellung 4711 storniert
+anna  storniert 5120: nein  Bestellung nicht gefunden
+anna  storniert 4712: nein  nicht möglich, Status: versendet
+None  storniert 4711: nein  nicht angemeldet
+Protokoll: 1 Eintrag

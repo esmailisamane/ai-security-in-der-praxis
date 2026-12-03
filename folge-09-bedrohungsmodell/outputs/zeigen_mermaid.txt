@@ -1,0 +1,27 @@
+flowchart LR
+  subgraph internet["fremd: jeder kann schreiben"]
+    Bewertende["Bewertende"]
+    Bewertungen["Bewertungen"]
+  end
+  subgraph browser["Kundin: angemeldet, Eingaben ungeprüft"]
+    Kundin["Kundin"]
+  end
+  subgraph modell["Modell: Ausgabe nicht vertrauenswürdig"]
+    Modell["Modell"]
+  end
+  subgraph server["unser Code"]
+    web_py["web.py"]
+    bot_py["bot.py"]
+  end
+  subgraph daten["unsere Datenbank"]
+    Bestellungen["Bestellungen"]
+  end
+  Kundin -->|"1: Chat-Nachricht"| web_py
+  web_py -->|"2: Chat-Nachricht"| bot_py
+  bot_py -->|"3: System-Prompt + Nachricht"| Modell
+  Modell -->|"4: Antwort"| bot_py
+  Bewertende -->|"5: Bewertungstext"| Bewertungen
+  Bewertungen -->|"6: Bewertungen"| bot_py
+  web_py -->|"7: Antwort"| Kundin
+  Kundin -->|"8: Klick: Stornieren 4711"| web_py
+  web_py -->|"9: Status = storniert"| Bestellungen

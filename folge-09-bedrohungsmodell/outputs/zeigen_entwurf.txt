@@ -1,0 +1,8 @@
+Entwurf 1: Modell storniert selbst
+  PROBLEM Fluss 9: Modell -> Bestellungen ändert Daten, Eingang aus Zone 'modell' wird nicht im Code geprüft
+  Trifecta: ACHTUNG: alle drei Eigenschaften in einem Ablauf – ein Bein entfernen oder Bestätigung einbauen
+
+Entwurf 2: Kundin klickt, Server prüft
+  ok: jede Vertrauensgrenze hat eine Prüfung im Code
+  Trifecta: ok: 2 von 3 – es fehlt Weg nach außen
+
