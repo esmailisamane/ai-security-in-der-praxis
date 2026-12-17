@@ -1,0 +1,2 @@
+﻿FEHLT  LLM04 Supply Chain: kein Eintrag
+FEHLT  LLM09 Vector and Embedding Weaknesses: kein Eintrag

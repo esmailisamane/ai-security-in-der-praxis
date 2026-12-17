@@ -78,3 +78,9 @@ Fachbegriffe aus dem Kurs, kurz erklärt. Wird mit jeder Folge erweitert.
 | **CVE** | „Common Vulnerabilities and Exposures“ – öffentliche Nummer für eine bekannte Sicherheitslücke, z. B. CVE-2025-32711. |
 | **Referenz-Link** | Markdown-Schreibweise `[text][r]` mit der Adresse weiter unten in einer Zeile `[r]: adresse`. Wird von Filtern leicht übersehen. |
 | **Erlaubt-Liste (Allowlist)** | Nur ausdrücklich Erlaubtes geht durch, alles andere wird blockiert – sicherer als eine Verbotsliste, die neue Schreibweisen nicht kennt. |
+| **NIST AI 100-2e2025** | Dokument der US-Standardbehörde NIST (März 2025), das Angriffe auf KI einteilt: bei generativer KI nach dem Ziel des Angreifers (Verfügbarkeit, Integrität, Privatsphäre, Missbrauch ermöglichen) und nach seiner Fähigkeit (Trainingsdaten, Query Access, Resource Control, Modell). Folge 10. |
+| **Query Access / Resource Control** | Zwei Fähigkeiten eines Angreifers nach NIST: Fragen direkt an das Modell stellen (Chat) bzw. Inhalte steuern, die das Modell später liest (z. B. Bewertungen, Webseiten). Folge 10. |
+| **MITRE ATLAS** | Wissensdatenbank über Angriffe auf KI-Systeme; beschreibt Angriffe als Etappen (Taktiken) mit Techniken, ähnlich MITRE ATT&CK. Folge 10. |
+| **CWE-1427** | Eintrag der Schwachstellen-Liste CWE: „Improper Neutralization of Input Used for LLM Prompting“ – die Schwachstelle hinter Prompt Injection. Folge 10. |
+| **Excessive Agency** | OWASP LLM03:2026: Eine Modell-Ausgabe löst eine Aktion aus, die mehr darf als nötig – zu viele Funktionen, zu viele Rechte oder zu viel Selbstständigkeit. Folge 10. |
+| **Risikokarte** | Unsere Tabelle, in der jedes OWASP-Risiko auf eine Stelle im eigenen Code zeigt (Status geschützt, offen oder noch nicht). Folge 10. |

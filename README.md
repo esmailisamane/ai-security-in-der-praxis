@@ -25,6 +25,7 @@ wichtige zusätzliche Schichten, aber nicht das Fundament.
 | 7 | Indirect Prompt Injection (Modul 2, Teil 2): versteckte Anweisungen in Bewertungen, Webseiten und unsichtbarem Text, Daten-Abfluss über Markdown-Bilder – vier Schutzschichten im Code · [Checkliste](checklisten/modul-2-folge-7-fremde-inhalte.md) | [folge-07-fremde-inhalte](folge-07-fremde-inhalte) |
 | 8 | Lethal Trifecta (Modul 2, Teil 3): private Daten + fremde Inhalte + Weg nach außen, warum Filter nicht reichen, Fallanalyse EchoLeak, Lücke im eigenen Filter behoben, Regel als Code (trifecta.py) · [Checkliste Modul 2](checklisten/modul-2-trifecta.md) | [folge-08-trifecta](folge-08-trifecta) |
 | 9 | Bedrohungsmodell in 30 Minuten (Modul 3, Teil 1): Datenflussdiagramm, Zonen und Vertrauensgrenzen, STRIDE, Fall Supabase MCP, Diagramm als Code (bedrohungsmodell.py), Stornieren sicher gebaut (storno.py) · [Vorlage](folge-09-bedrohungsmodell/VORLAGE_bedrohungsmodell.md) | [folge-09-bedrohungsmodell](folge-09-bedrohungsmodell) |
+| 10 | OWASP Top 10 for LLM 2026 + NIST (Modul 3, Teil 2): Ziele und Fähigkeiten eines Angreifers (NIST AI 100-2e2025), MITRE ATLAS als Route, was sich gegenüber 2025 geändert hat, alle zehn Risiken mit ShopFix-Beispiel, Anhang A (CWE, ATLAS, NIST), Risikokarte als Code (risikokarte.py) · [Vorlage OWASP-Check](folge-10-owasp-nist/VORLAGE_owasp_check.md) | [folge-10-owasp-nist](folge-10-owasp-nist) |
 
 Weitere Folgen kommen nach und nach dazu. Der Plan wird laufend aktualisiert.
 

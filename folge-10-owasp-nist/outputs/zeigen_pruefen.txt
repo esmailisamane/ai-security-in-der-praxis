@@ -1,0 +1,2 @@
+﻿ok: alle 10 Risiken stehen auf der Karte, jeder offene Punkt hat einen Plan
+7 geschützt, 3 offen, 2 noch_nicht

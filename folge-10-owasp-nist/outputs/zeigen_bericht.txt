@@ -1,0 +1,58 @@
+﻿LLM01 Prompt Injection
+  ? Kann fremder Text ändern, was das Modell tut?
+  [geschützt] Chat-Nachricht (Fluss 1), Bewertungen (Fluss 6)
+      Schutz: Rollen-Marker, fremden Text einpacken, Trifecta-Regel (Folge 3, 7, 8)
+      NIST:   Integrität (integrity violation)
+LLM02 Sensitive Information Disclosure
+  ? Können private Daten hinausgehen?
+  [geschützt] Links und Bilder in der Antwort (Fluss 4 -> 7)
+      Schutz: Erlaubt-Liste für jede Adresse in der Antwort (Folge 7, 8)
+      NIST:   Privatsphäre (privacy compromise)
+  [geschützt] fremde Bestellung stornieren
+      Schutz: gleiche Antwort für 'nicht deine' und 'gibt es nicht' (Folge 9)
+      NIST:   Privatsphäre (privacy compromise)
+LLM03 Excessive Agency
+  ? Darf eine Modell-Ausgabe mehr auslösen als nötig?
+  [geschützt] Bestellung stornieren
+      Schutz: Modell schlägt nur vor; Kundin klickt, Server prüft (Folge 9)
+      NIST:   Integrität (integrity violation)
+LLM04 Supply Chain
+  ? Wissen wir, woher Modell und Pakete kommen?
+  [offen] Modell über den Namen geladen (llama3.2:3b), Python-Pakete
+      Schutz: uv.lock: Versionen + Prüfsummen; Modell nur per Name (Modul 8)
+      NIST:   Integrität (integrity violation)
+LLM05 Data and Model Poisoning
+  ? Kann jemand ändern, was das Modell lernt oder liest?
+  [noch_nicht] Fakten und Trainingsdaten des Modells
+      Schutz: - (Modul 6 (RAG), Modul 8)
+      NIST:   Integrität (integrity violation)
+LLM06 Unbounded Consumption
+  ? Kann uns jemand Zeit, Geld, Tokens verbrennen lassen?
+  [geschützt] lange Chat-Nachrichten
+      Schutz: Längen-Grenze + Token-Budget vor dem Senden (Folge 4)
+      NIST:   Verfügbarkeit (availability breakdown)
+  [offen] tausende Storno-Klicks
+      Schutz: - (Modul 9 (Begrenzung pro Minute))
+      NIST:   Verfügbarkeit (availability breakdown)
+LLM07 Misinformation
+  ? Wird aus einer falschen Antwort eine falsche Handlung?
+  [offen] Versand- und Rückgabe-Fakten in der Antwort
+      Schutz: - (Modul 6 (Grounding))
+      NIST:   Integrität (integrity violation)
+LLM08 Hidden Context Exposure
+  ? Würde es wehtun, wenn der Prompt öffentlich wäre?
+  [geschützt] System-Prompt
+      Schutz: keine Geheimnisse im Prompt; Gutscheine entscheidet der Code (Folge 6)
+      NIST:   Privatsphäre (privacy compromise)
+LLM09 Vector and Embedding Weaknesses
+  ? Zeigt die Suche Daten der falschen Person?
+  [noch_nicht] ShopFix hat noch keinen Vektorspeicher
+      Schutz: - (Modul 6 (RAG))
+      NIST:   Privatsphäre (privacy compromise)
+LLM10 Improper Output Handling
+  ? Prüfen wir die Ausgabe, bevor sie weitergeht?
+  [geschützt] Antwort im Browser
+      Schutz: reiner Text + Content-Security-Policy (Folge 7)
+      NIST:   Integrität (integrity violation)
+
+7 geschützt, 3 offen, 2 noch_nicht
